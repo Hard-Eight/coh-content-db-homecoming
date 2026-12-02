@@ -96,8 +96,8 @@ import { Sybil } from './sybil'
 export const GLADIATOR_BADGES: BadgeData[] = [
   Lanista,
   GrandLanista,
-  5thColumnist,
-  7thGenerationParagonProtector,
+  _5thColumnist,
+  _7thGenerationParagonProtector,
   Abomination,
   RiktiDrone,
   Anathema,
