@@ -146,6 +146,8 @@ import { Peacekeeper } from './peacekeeper'
 import { TwoBirdsOneStone } from './two-birds-one-stone'
 import { MutatedMarauder } from './mutated-marauder'
 import { Dreamcatcher } from './dreamcatcher'
+import { OneShotOneKill } from './one-shot-one-kill'
+import { HeavyWeaponsGuy } from './heavy-weapons-guy'
 
 export const DEFEAT_BADGES: BadgeData[] = [
   SpiderSmasher,
@@ -177,6 +179,8 @@ export const DEFEAT_BADGES: BadgeData[] = [
   CoolCustomer,
   TotallyRadical,
   AnkleBiter,
+  OneShotOneKill,
+  HeavyWeaponsGuy,
   Protectorate,
   Buddy,
   Gangbuster,
