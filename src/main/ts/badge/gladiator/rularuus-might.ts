@@ -9,7 +9,7 @@ export const RularuusMight: BadgeData = {
   releaseDate: '2026-12-30',
   morality: 'all',
   badgeText: `The Rulu-Shin will show you a taste of Rularuu's power.`,
-  acquisition: `Complete one part of Who Will Die?`,
+  acquisition: `Complete one part of "Who Will Die?".`,
   links: [
     { title: `Rularuu's Might Badge`, href: 'https://homecoming.wiki/wiki/Rularuu%27s_Might_Badge' },
   ],
