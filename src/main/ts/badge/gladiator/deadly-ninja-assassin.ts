@@ -5,7 +5,7 @@ export const DeadlyNinjaAssassin: BadgeData = {
   key: 'deadly-ninja-assassin',
   gameId: 'Gladiator_Deadly_Ninja_Assassin',
   setTitleId: [2613],
-  name: 'Deadly Ninja Assassin,
+  name: 'Deadly Ninja Assassin',
   releaseDate: '2026-12-30',
   morality: 'all',
   badgeText: `This modern arena is no match for those trained in the Coliseum.`,
