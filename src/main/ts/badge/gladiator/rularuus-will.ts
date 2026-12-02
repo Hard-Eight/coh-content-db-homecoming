@@ -11,7 +11,7 @@ export const RularuusWill: BadgeData = {
   badgeText: `The Rulu-Shin are ready to take action in service of Rularuu.`,
   acquisition: `Complete all parts of Who Will Die?`,
   links: [
-    { title: 'Rularuu's Will Badge', href: 'https://homecoming.wiki/wiki/Rularuu%27s_Will_Badge' },
+    { title: `Rularuu's Will Badge`, href: 'https://homecoming.wiki/wiki/Rularuu%27s_Will_Badge' },
   ],
   icon: 'https://n15g.github.io/coh-content-db-homecoming/images/badges/gladiator/gladiator.png',
 }
