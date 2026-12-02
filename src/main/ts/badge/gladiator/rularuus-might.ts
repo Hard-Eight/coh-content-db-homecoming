@@ -5,7 +5,7 @@ export const RularuusMight: BadgeData = {
   key: 'rularuus-might',
   gameId: 'Gladiator_Rularuus_Might',
   setTitleId: [2621],
-  name: 'Rularuu's Might',
+  name: `Rularuu's Might`,
   releaseDate: '2026-12-30',
   morality: 'all',
   badgeText: `The Rulu-Shin will show you a taste of Rularuu's power.`,
