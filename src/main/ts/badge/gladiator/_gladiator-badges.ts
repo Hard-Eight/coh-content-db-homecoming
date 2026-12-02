@@ -187,4 +187,3 @@ export const GLADIATOR_BADGES: BadgeData[] = [
   WolfSpiderTacOps,
   Wraith,
 ]
-  
