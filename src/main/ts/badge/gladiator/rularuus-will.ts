@@ -5,7 +5,7 @@ export const RularuusWill: BadgeData = {
   key: 'rularuus-will',
   gameId: 'Gladiator_Rularuus_Will',
   setTitleId: [2622],
-  name: 'Rularuu's Will',
+  name: `Rularuu's Will`,
   releaseDate: '2026-12-30',
   morality: 'all',
   badgeText: `The Rulu-Shin are ready to take action in service of Rularuu.`,
