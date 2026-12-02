@@ -228,6 +228,7 @@ import { DreamHunter } from './dream-hunter'
 import { PositronsRecruit } from './positrons-recruit'
 import { SomeAssemblyRequired } from './some-assembly-required'
 import { Unmasked } from './unmasked'
+import { VanquisherOfNightmares } from './vanquisher-of-nightmares'
 
 export const ACCOMPLISHMENT_BADGES: BadgeData[] = [
 
@@ -458,6 +459,7 @@ export const ACCOMPLISHMENT_BADGES: BadgeData[] = [
   SomeAssemblyRequired,
   TestedByCombat,
   ChromaticCombatant,
+  VanquisherOfNightmares,
   DreamHunter,
   Unmasked,
 ]
