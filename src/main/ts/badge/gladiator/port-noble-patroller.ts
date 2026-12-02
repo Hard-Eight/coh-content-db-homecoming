@@ -3,7 +3,7 @@ import { BadgeData } from 'coh-content-db'
 export const PortNoblePatroller: BadgeData = {
   type: 'gladiator',
   key: 'port-noble-patroller',
-  gameId: 'Gladiator_Port_Noble_Patroller,
+  gameId: 'Gladiator_Port_Noble_Patroller',
   setTitleId: [2617],
   name: 'Port Noble Patroller',
   releaseDate: '2026-12-30',
